@@ -1,7 +1,7 @@
 # Tesseract-PIM: Offloading Quantum Tesseract Decoding to UPMEM PIM
 
 ## Overview
-
+<img width="3360" height="1296" alt="Tesseract-CPU-DPU" src="https://github.com/user-attachments/assets/a82bac52-60c5-46c2-83b3-68a12c6d5608" />
 This project offloads performance-critical work from the Tesseract quantum
 error-correction decoder to UPMEM Processing-in-Memory (PIM) Data Processing
 Units (DPUs).
